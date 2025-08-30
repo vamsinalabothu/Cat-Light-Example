@@ -1,0 +1,41 @@
+body{
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bulb-img {
+  width: 80px;
+  margin-left: 40px;
+}
+.cat-img{
+  width: 150px;
+}
+.switch-board{
+  display: flex;
+  justify-content: space-around;
+}
+.off-switch{
+  width: 60px;
+  height: 30px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(34, 215, 34);
+  color: black;
+  cursor: pointer;
+}
+.on-switch{
+  width: 60px;
+  height: 30px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(235, 25, 25);
+  color: white;
+  cursor: pointer;
+}
+p{
+  color: red;
+  font-size: medium;
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
